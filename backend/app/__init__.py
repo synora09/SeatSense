@@ -1,0 +1,1 @@
+"""SeatSense backend application package."""
