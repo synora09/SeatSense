@@ -1,0 +1,144 @@
+{
+  "layout_name": "Sample LRC Layout (Temporary Fictional Data)",
+  "version": "1.0",
+  "is_sample_data": true,
+  "disclaimer": "SAMPLE DATA ONLY: Fictional floors, rooms, tables, and seat coordinates for Milestone 1 demonstration and testing. Not actual ABV-IIITM Gwalior LRC layout.",
+  "floors": [
+    {
+      "floor_number": 0,
+      "name": "Ground Floor (Sample Layout)",
+      "description": "Sample ground-level reading zones for prototype testing (not verified LRC layout).",
+      "rooms": [
+        {
+          "room_code": "SAMPLE-GF-A",
+          "name": "Sample Quiet Reading Hall A",
+          "description": "Sample quiet individual study zone (not verified LRC layout).",
+          "is_active": true,
+          "tables": [
+            {
+              "table_code": "T-A1",
+              "label": "Sample Table A1 (4-Seat)",
+              "capacity": 4,
+              "pos_x": 40.0,
+              "pos_y": 40.0,
+              "width": 140.0,
+              "height": 90.0,
+              "seat_prefix": "GF-A-T01"
+            },
+            {
+              "table_code": "T-A2",
+              "label": "Sample Table A2 (6-Seat)",
+              "capacity": 6,
+              "pos_x": 240.0,
+              "pos_y": 40.0,
+              "width": 180.0,
+              "height": 90.0,
+              "seat_prefix": "GF-A-T02"
+            },
+            {
+              "table_code": "T-A3",
+              "label": "Sample Table A3 (8-Seat)",
+              "capacity": 8,
+              "pos_x": 40.0,
+              "pos_y": 190.0,
+              "width": 220.0,
+              "height": 95.0,
+              "seat_prefix": "GF-A-T03"
+            }
+          ]
+        },
+        {
+          "room_code": "SAMPLE-GF-B",
+          "name": "Sample Reference Section B",
+          "description": "Sample reference seating area (not verified LRC layout).",
+          "is_active": true,
+          "tables": [
+            {
+              "table_code": "T-B1",
+              "label": "Sample Table B1 (4-Seat)",
+              "capacity": 4,
+              "pos_x": 40.0,
+              "pos_y": 40.0,
+              "width": 140.0,
+              "height": 90.0,
+              "seat_prefix": "GF-B-T01"
+            },
+            {
+              "table_code": "T-B2",
+              "label": "Sample Table B2 (6-Seat)",
+              "capacity": 6,
+              "pos_x": 240.0,
+              "pos_y": 40.0,
+              "width": 180.0,
+              "height": 90.0,
+              "seat_prefix": "GF-B-T02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "floor_number": 1,
+      "name": "First Floor (Sample Layout)",
+      "description": "Sample upper-level study zones for prototype testing (not verified LRC layout).",
+      "rooms": [
+        {
+          "room_code": "SAMPLE-FF-C",
+          "name": "Sample Collaborative Study Zone C",
+          "description": "Sample group study seating (not verified LRC layout).",
+          "is_active": true,
+          "tables": [
+            {
+              "table_code": "T-C1",
+              "label": "Sample Table C1 (6-Seat)",
+              "capacity": 6,
+              "pos_x": 40.0,
+              "pos_y": 40.0,
+              "width": 180.0,
+              "height": 90.0,
+              "seat_prefix": "FF-C-T01"
+            },
+            {
+              "table_code": "T-C2",
+              "label": "Sample Table C2 (8-Seat)",
+              "capacity": 8,
+              "pos_x": 270.0,
+              "pos_y": 40.0,
+              "width": 220.0,
+              "height": 95.0,
+              "seat_prefix": "FF-C-T02"
+            }
+          ]
+        },
+        {
+          "room_code": "SAMPLE-FF-D",
+          "name": "Sample Exam Prep Hall D",
+          "description": "Sample extended-hours hall (not verified LRC layout).",
+          "is_active": true,
+          "tables": [
+            {
+              "table_code": "T-D1",
+              "label": "Sample Table D1 (4-Seat)",
+              "capacity": 4,
+              "pos_x": 40.0,
+              "pos_y": 40.0,
+              "width": 140.0,
+              "height": 90.0,
+              "seat_prefix": "FF-D-T01"
+            },
+            {
+              "table_code": "T-D2",
+              "label": "Sample Table D2 (8-Seat)",
+              "capacity": 8,
+              "pos_x": 240.0,
+              "pos_y": 40.0,
+              "width": 220.0,
+              "height": 95.0,
+              "seat_prefix": "FF-D-T02"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
